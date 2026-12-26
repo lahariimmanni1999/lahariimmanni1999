@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**lahariimmanni1999/lahariimmanni1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Lahari Immanni 👋
 
-Here are some ideas to get you started:
+### Software Engineer | .NET Developer | Exploring Generative AI & Agentic AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineer with **3.9 years of professional experience** in software development and application support.
+
+My experience includes working with .NET technologies, C#, ASP.NET, and SQL Server. Currently, I'm expanding my knowledge in Generative AI, Agentic AI, and Python through hands-on learning and projects.
+
+### 💻 Technical Skills
+
+- **Programming:** C#, Python
+- **.NET Technologies:** ASP.NET, .NET Framework
+- **Database:** SQL Server
+- **AI & GenAI:** LLMs, RAG, LangChain, Embeddings, Vector Databases
+- **Tools:** Git, GitHub, Visual Studio, VS Code
+- **Application Support:** Production Support, Incident Management, ServiceNow
+
+### 🚀 Learning & Exploring
+
+- Generative AI and Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- LangChain and LLM applications
+- Python for AI development
+- Cloud technologies
+
+### 📂 Projects & Learning
+
+- **NLP Language Processing Fundamentals:** Hands-on implementation of text processing techniques including tokenization, stemming, lemmatization, POS tagging, and Named Entity Recognition using Python, NLTK, and spaCy.
+- **RAG-based Document Q&A System(In Progress):** Building a document question-answering applications using Python, LangChain, Gemini API, embeddings, and vector databases(ChromaDB).
+
+### 📜 Certifications & Learning
+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Diploma in Generative AI & Agentic AI (CTDS - 6 month hands-on course)
+- Kaggle 5-Day AI Agents Intensive Course
+
+### 📫 Connect with Me
+
+- **GitHub:** [lahariimmanni1999](https://github.com/lahariimmanni1999)
+- **LinkedIn:** https://www.linkedin.com/in/lahari-immanni
+
+---
+
+*Always learning, building, and exploring new technologies.*
+
