@@ -26,8 +26,8 @@ My experience includes working with .NET technologies, C#, ASP.NET, and SQL Serv
 
 ### 📂 Projects & Learning
 
-- **NLP Language Processing Fundamentals:** Hands-on implementation of text processing techniques including tokenization, stemming, lemmatization, POS tagging, and Named Entity Recognition using Python, NLTK, and spaCy.
-- **RAG-based Document Q&A System(In Progress):** Building a document question-answering applications using Python, LangChain, Gemini API, embeddings, and vector databases(ChromaDB).
+- **[Natural Language Processing (NLP) Fundamentals](https://github.com/lahariimmanni1999/Natural-Language-Processing-Fundamentals):** Hands-on implementation of text processing techniques including tokenization, stemming, lemmatization, POS tagging, and Named Entity Recognition using Python, NLTK, and spaCy.
+- **RAG-based Document Q&A System (In Progress):** Building a document question-answering application using Python, LangChain, Gemini API, embeddings, and vector databases (ChromaDB).
 
 ### 📜 Certifications & Learning
 
